@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T11:33:36+00:00",
-  "count": 722,
+  "generated_at": "2026-12-03T15:35:01+00:00",
+  "count": 733,
   "sources": {
     "parc": {
       "name": "PARC (herpetology)",
@@ -9,7 +9,7 @@
     },
     "tamu": {
       "name": "TAMU Natural Resources Board",
-      "count": 771,
+      "count": 781,
       "ok": true
     },
     "fws": {
@@ -19,7 +19,7 @@
     },
     "afwa": {
       "name": "AFWA member agencies",
-      "count": 18,
+      "count": 19,
       "ok": true
     },
     "reliefweb": {
@@ -46,115 +46,6 @@
       "detail_url": null,
       "source": "PARC (herpetology)",
       "source_key": "parc"
-    },
-    {
-      "id": "tamu-120368",
-      "title": "M.S. Assistantship: Gray Fox Survival, Mortality & Reproduction",
-      "description": "The Department of Biology at Northern Michigan University, in collaboration with the Michigan Department of Natural Resources (MI DNR) Wildlife Division, is seeking a highly motivated Graduate Research Assistant to serve as the Northern Forest Wildlife Research Fellow and comp…",
-      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120368",
-      "employer": "Northern Michigan University",
-      "employer_type": "State",
-      "location": "1401 Presque Isle Ave (Marquette, Michigan)",
-      "salary": "up to $18,000 per year",
-      "deadline": "2026-12-02",
-      "deadline_raw": "12/02/2026",
-      "published": "2026-11-23",
-      "tags": [
-        "Graduate Opportunities"
-      ],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120368",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "tamu-120366",
-      "title": "M.S. Assistantship: Gray Wolf Foraging Ecology & Space Use",
-      "description": "The Wildlife Ecology and Conservation Science Lab in the Department of Biology at Northern Michigan University, in collaboration with the National Park Service (NPS), is seeking a highly motivated Graduate Research Assistant to complete a Master of Science project investigatin…",
-      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120366",
-      "employer": "Northern Michigan University",
-      "employer_type": "State",
-      "location": "1401 Presque Isle Ave (Marquette, Michigan)",
-      "salary": "up to $18,000 per year",
-      "deadline": "2026-12-02",
-      "deadline_raw": "12/02/2026",
-      "published": "2026-11-23",
-      "tags": [
-        "Graduate Opportunities"
-      ],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120366",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "tamu-120291",
-      "title": "Natural Resource Officer I/Park Ranger",
-      "description": "NATURAL RESOURCE OFFICER I (PARK RANGER) - POSITION# K0238432 This classified, permanent full-time position is located at Meade State Park, Parks Division; and is directly supervised by the State Park Manager Supervisor I. Key Responsibilities:· Administers and participates in…",
-      "url": "https://admin.ks.gov/services/state-employment-center",
-      "employer": "Kansas Department of Wildlife and Parks",
-      "employer_type": "State",
-      "location": "Norton, Kansas",
-      "salary": "starting at $25.94 per hour",
-      "deadline": "2026-12-02",
-      "deadline_raw": "12/02/2026",
-      "published": "2026-11-19",
-      "tags": [],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120291",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "tamu-106155",
-      "title": "COASTAL PRESCRIBED FIRE CREW TECHNICIAN",
-      "description": "JOB TITLE: COASTAL Prescribed Fire Crew TechnicianSALARY GRADE: Up to $20.00/HRFLSA STATUS: SubjectEMPLOYMENT DATES: 11 Months from start date EQUAL EMPLOYMENT OPPORTUNITY EMPLOYER Applications are now being accepted; must send to laura.webster@ncparks.gov . A pd-107 state job…",
-      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=106155",
-      "employer": "NC State Parks",
-      "employer_type": "State",
-      "location": "Cliffs of the Neuse State Park (Seven Springs, NC, North Carolina)",
-      "salary": "$15 to $20 per hour",
-      "deadline": "2026-12-02",
-      "deadline_raw": "12/02/2026",
-      "published": "2026-11-10",
-      "tags": [],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=106155",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "tamu-94795",
-      "title": "Cheetah Research Project – South Africa",
-      "description": "Ongoing monitoring of free-roaming cheetahs within a 27,000-hectare (66,700-acre) nature reserve in Limpopo, South Africa, provides a basis for investigating their movements and population ecology. By combining photographic records and spatial information, the project contribu…",
-      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=94795",
-      "employer": "Bushveld Biodiversity Research Centre",
-      "employer_type": "Private",
-      "location": "5GG9+W3 Maasstroom, South Africa (South Africa)",
-      "salary": "none",
-      "deadline": "2026-12-02",
-      "deadline_raw": "12/02/2026",
-      "published": "2026-10-01",
-      "tags": [
-        "Undergraduate Opportunities",
-        "Graduate Opportunities"
-      ],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=94795",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "fws-CBYN-27-13104506-MP-JMJ",
-      "title": "Budget Analyst",
-      "description": "This position is located within the Department of the Interior, U.S. Fish and Wildlife Service, within the Huron Wetland Management District, Western South Dakota Wetland Management District Complex and will be filled at one of the below duty stations: Huron, SD Columbia, SD M…",
-      "url": "https://www.usajobs.gov:443/job/893363400",
-      "employer": "U.S. Fish and Wildlife Service",
-      "employer_type": "Federal",
-      "location": "Multiple Locations",
-      "salary": "$61722 – $97087 PA",
-      "deadline": "2026-12-02",
-      "deadline_raw": "2026-12-02T23:59:59.9970",
-      "published": "2026-11-18",
-      "tags": [],
-      "detail_url": "https://www.usajobs.gov:443/job/893363400",
-      "source": "USAJobs · Fish & Wildlife Service",
-      "source_key": "fws"
     },
     {
       "id": "tamu-120487",
@@ -434,6 +325,23 @@
       "published": "2026-11-13",
       "tags": [],
       "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120146",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
+      "id": "tamu-119425",
+      "title": "Public Lands Manager I",
+      "description": "PUBLIC LANDS MANAGER I - Position #K0238599 This permanent, full-time unclassified position is located at Cheyenne Bottoms Wildlife Area, in the Public Lands Division, Region 4; and is directly supervised by Jason Wagner, Public Lands Manager III. Key Responsibilities: · Invol…",
+      "url": "https://admin.ks.gov/services/state-employment-center",
+      "employer": "Kansas Department of Wildlife and Parks",
+      "employer_type": "State",
+      "location": "Great Bend, Kansas",
+      "salary": "starting at $25.73 per hour",
+      "deadline": "2026-12-04",
+      "deadline_raw": "12/04/2026",
+      "published": "2026-11-11",
+      "tags": [],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=119425",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
     },
@@ -929,46 +837,6 @@
       "source_key": "tamu"
     },
     {
-      "id": "tamu-95765",
-      "title": "Giraffe Research Internship in South Africa",
-      "description": "This internship focuses on giraffe monitoring and research within a 27,000-hectare (66,700-acre) nature reserve in Limpopo, South Africa. The reserve includes bushveld, savanna, and woodland habitats and supports a variety of free-roaming wildlife, including giraffes, 17 speci…",
-      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=95765",
-      "employer": "Bushveld Biodiversity Research Centre",
-      "employer_type": "Private",
-      "location": "5GG9+W3 Maasstroom, South Africa (Maasstroom, South Africa)",
-      "salary": "none",
-      "deadline": "2026-12-04",
-      "deadline_raw": "12/04/2026",
-      "published": "2026-09-21",
-      "tags": [
-        "Undergraduate Opportunities",
-        "Graduate Opportunities"
-      ],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=95765",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "tamu-105067",
-      "title": "Herpetofauna Research Internship in South Africa",
-      "description": "The Bushveld Biodiversity Research Centre (BBRC) offers a field-based internship focused on reptiles and amphibians, with an emphasis on microhabitat use and species diversity.About the SiteBBRC is situated on a 27,000-hectare (66,700-acre) wildlife reserve that supports a ran…",
-      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=105067",
-      "employer": "Bushveld Biodiversity Research Centre",
-      "employer_type": "Private",
-      "location": "5GG9+W3 Maasstroom, South Africa",
-      "salary": "none",
-      "deadline": "2026-12-04",
-      "deadline_raw": "12/04/2026",
-      "published": "2026-09-02",
-      "tags": [
-        "Undergraduate Opportunities",
-        "Graduate Opportunities"
-      ],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=105067",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
       "id": "fws-CBYM-27-13105138-MP-BRZ",
       "title": "Archeologist",
       "description": "You will serve as a Archeologist with US Fish and Wildlife Service. Location is negotiable within Department of the Interior (DOI) facilities located in the following states: Minnesota, Wisconsin, Illinois, Indiana, Michigan, Ohio, Pennsylvania, New York, Iowa, and Missouri. P…",
@@ -1105,25 +973,6 @@
         "Undergraduate Opportunities"
       ],
       "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120319",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "tamu-119107",
-      "title": "Tropical Conservation Internship and Volunteer Program with Kekoldi Research and Education Alliance",
-      "description": "The Kekoldi Research and Education Alliance is a nonprofit NGO that runs a long-term biodiversity monitoring program in the Kéköldi Indigenous Reserve. From a remote field station in the middle of the rainforest, staff and participants conduct wildlife surveys in Costa Rica's…",
-      "url": "https://impact-network.org.uk/ngo/kekoldi-rainforest-project",
-      "employer": "KREA Kekoldi Research and Education Alliance",
-      "employer_type": "Private",
-      "location": "Kekoldi Indigenous Reserve (Costa Rica)",
-      "salary": "none",
-      "deadline": "2026-12-05",
-      "deadline_raw": "12/05/2026",
-      "published": "2026-11-18",
-      "tags": [
-        "Undergraduate Opportunities"
-      ],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=119107",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
     },
@@ -1954,6 +1803,23 @@
       "detail_url": "https://www.usajobs.gov:443/job/894516100",
       "source": "USAJobs · Fish & Wildlife Service",
       "source_key": "fws"
+    },
+    {
+      "id": "tamu-120567",
+      "title": "Forester",
+      "description": "APPLICATION ACCEPTED FROM: ALL PERSONS INTERESTEDDIVISION: GREENSPACESECTION: URBAN FORESTRYLOCATION: 12025 Sowden Rd, Houston, TX 77055WORKDAYS & HOURS: MON-FRI; 6:30 AM TO 3:30 PM * *Subject to change DESCRIPTION OF DUTIES/ESSENTIAL FUNCTIONSThe Houston Parks and Recreation…",
+      "url": "https://www.governmentjobs.com/careers/houston/jobs/5561734/forester-gs?department[0]=Parks%20and%20Recreation&sort=PositionTitle%7CAscending&pagetype=jobOpportunitiesJobs",
+      "employer": "City of Houston Parks and Recreation Department",
+      "employer_type": "City",
+      "location": "12025 Sowden (Houston, Texas)",
+      "salary": "$49,753.60 per year",
+      "deadline": "2026-12-10",
+      "deadline_raw": "12/10/2026",
+      "published": "2026-12-02",
+      "tags": [],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120567",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
     },
     {
       "id": "tamu-120391",
@@ -2829,6 +2695,23 @@
       "source_key": "fws"
     },
     {
+      "id": "tamu-120554",
+      "title": "KFBRP Predator Control Field Technician",
+      "description": "KFBRP Predator Control Field TechnicianSUMMARY OF POSITION:Regular, Full-Time, Limited-Term (not to exceed six (6) months in duration from date of hire), RCUH Non-Civil Service position with the Pacific Cooperative Studies Unit (PCSU), Kauai Forest Bird Recovery Project (KFBRP…",
+      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120554",
+      "employer": "Kauai Forest Bird Recovery Project",
+      "employer_type": "State",
+      "location": "multiple",
+      "salary": "$20.50 to $22.50 per hour",
+      "deadline": "2026-12-14",
+      "deadline_raw": "12/14/2026",
+      "published": "2026-12-02",
+      "tags": [],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120554",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
       "id": "tamu-97714",
       "title": "Volunteer with Sea turtles Nesting",
       "description": "VOLUNTEER POSITION-ON GOING CALLThe Leatherback Trust is opening spaces for volunteers in our sea turtle nesting monitoring project in Guanacaste, Costa Rica. Our project focuses on conservation and research of three endangered species of sea turtles. We run a small camp near…",
@@ -3108,7 +2991,7 @@
     {
       "id": "fws-CAXB-27-13126621-DE-LL",
       "title": "Administrative Support Assistant",
-      "description": "This position is an Administrative Support Assistant, GS-0303-07 working in Anchorage, Alaska for the R7-Anchorage Fish and Wildlife Field Office. First time hires to the Federal government normally start at the step 1 rate. Cost of Living Allowance (COLA) rate of 1.49% is aut…",
+      "description": "This position is an Administrative Support Assistant, GS-0303-07 working in Anchorage, Alaska for the R7-Anchorage Fish and Wildlife Field Office or Marine Mammals Management Office. First time hires to the Federal government normally start at the step 1 rate. Cost of Living A…",
       "url": "https://www.usajobs.gov:443/job/894594200",
       "employer": "U.S. Fish and Wildlife Service",
       "employer_type": "Federal",
@@ -3582,23 +3465,6 @@
       "source_key": "fws"
     },
     {
-      "id": "fws-CBYO-27-13124715-IMP-SL",
-      "title": "Fish and Wildlife Biologist",
-      "description": "You will serve as a Fish and Wildlife Biologist (Code 4 Supervisor) at the U.S. Fish and Wildlife Service, Wisconsin State Private Lands Office and Michigan State Private Lands Office. You will serve as a State Coordinator for Private Lands leading operational Service Partners…",
-      "url": "https://www.usajobs.gov:443/job/894726300",
-      "employer": "U.S. Fish and Wildlife Service",
-      "employer_type": "Federal",
-      "location": "Multiple Locations",
-      "salary": "$89508 – $152625 PA",
-      "deadline": "2026-12-15",
-      "deadline_raw": "2026-12-15T23:59:59.9970",
-      "published": "2026-12-02",
-      "tags": [],
-      "detail_url": "https://www.usajobs.gov:443/job/894726300",
-      "source": "USAJobs · Fish & Wildlife Service",
-      "source_key": "fws"
-    },
-    {
       "id": "tamu-120548",
       "title": "Biological Science Research Technician 2: Native Plant Propagation Crew Lead",
       "description": "This recruitment will be used to fill one full-time, Biological Science Research Technician 2: Native Plant Propagation Crew Lead for the Oregon State University Human and Ecosystem Resiliency and Sustainability (HERS) Lab at the Cascades Campus. This is a limited duration app…",
@@ -3724,6 +3590,23 @@
       "source_key": "tamu"
     },
     {
+      "id": "fws-CBYM-27-13122762-DE-DSG",
+      "title": "Fish Biologist",
+      "description": "You will serve as a Fish Biologist for the Columbia River Fish & Wildlife Conservation Office. Duty station is Vancouver, Washington. This is a term position (more than 1 year) with an initial appointment expecting to last at least 13 months but may be extended up to a total o…",
+      "url": "https://www.usajobs.gov:443/job/894371300",
+      "employer": "U.S. Fish and Wildlife Service",
+      "employer_type": "Federal",
+      "location": "Vancouver, Washington",
+      "salary": "$66505 – $86461 PA",
+      "deadline": "2026-12-16",
+      "deadline_raw": "2026-12-16T23:59:59.9970",
+      "published": "2026-12-03",
+      "tags": [],
+      "detail_url": "https://www.usajobs.gov:443/job/894371300",
+      "source": "USAJobs · Fish & Wildlife Service",
+      "source_key": "fws"
+    },
+    {
       "id": "fws-CBYM-27-13121179-DE-JS",
       "title": "Biological Science Technician (Fish)",
       "description": "You will serve as a Biological Science Technician (Fish) . You may be required to work on-call, evenings, weekends, holidays, overtime and shift work. GS5: $50,420 Step 1 - $65,540 Step 10 GS6: $56,205 Step 1 - $73,063 Step 10 First time hires to the Federal government normall…",
@@ -3754,6 +3637,23 @@
       "published": "2026-12-02",
       "tags": [],
       "detail_url": "https://www.usajobs.gov:443/job/894704800",
+      "source": "USAJobs · Fish & Wildlife Service",
+      "source_key": "fws"
+    },
+    {
+      "id": "fws-CBYO-27-13126267-DH-JP",
+      "title": "FISH AND WILDLIFE BIOLOGIST",
+      "description": "You will serve as a FISH AND WILDLIFE BIOLOGIST for the US Fish & Wildlife Service Region 3, Crab Orchard Superfund Project. First time hires to the Federal government normally start at the step 1 rate.",
+      "url": "https://www.usajobs.gov:443/job/894932300",
+      "employer": "U.S. Fish and Wildlife Service",
+      "employer_type": "Federal",
+      "location": "Marion, Illinois",
+      "salary": "$106437 – $138370 PA",
+      "deadline": "2026-12-16",
+      "deadline_raw": "2026-12-16T23:59:59.9970",
+      "published": "2026-12-03",
+      "tags": [],
+      "detail_url": "https://www.usajobs.gov:443/job/894932300",
       "source": "USAJobs · Fish & Wildlife Service",
       "source_key": "fws"
     },
@@ -4353,6 +4253,45 @@
       "source_key": "tamu"
     },
     {
+      "id": "tamu-120251",
+      "title": "Postdoctoral Research Fellow: Diadromous Fish Passage",
+      "description": "The postdoctoral fellow will lead data synthesis and modeling efforts to understand how diadromous fish passage at lowhead lock and dams on the Cape Fear River, NC, is affected by both mitigation efforts and environmental conditions. The post-doc will work closely with a diver…",
+      "url": "https://www.farmerlabclemson.com/opportunities.html",
+      "employer": "Clemson University",
+      "employer_type": "State",
+      "location": "Clemson University (Clemson, South Carolina)",
+      "salary": "starting at $75,000 per year",
+      "deadline": "2026-12-20",
+      "deadline_raw": "12/20/2026",
+      "published": "2026-12-02",
+      "tags": [
+        "Faculty / Post-Doc Appointments"
+      ],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120251",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
+      "id": "tamu-120559",
+      "title": "Research Specialist and Lab Manager",
+      "description": "The Hemingway and Tanner labs are seeking a highly motivated individual to join our laboratories as a Research Specialist and Laboratory Manager for an NSF-funded project studying choice overload in non-human animals. This key team member will manage field- and lab-based behav…",
+      "url": "https://fa-ewlq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10791",
+      "employer": "University of Tennessee, Knoxville",
+      "employer_type": "Private",
+      "location": "569 Dabney Hall (Knoxville, Tennessee)",
+      "salary": "$50,000 per year",
+      "deadline": "2026-12-20",
+      "deadline_raw": "12/20/2026",
+      "published": "2026-12-02",
+      "tags": [
+        "Graduate Opportunities",
+        "Grant"
+      ],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120559",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
       "id": "tamu-120401",
       "title": "Research Scientist, Associate",
       "description": "See the link below for additional information and to apply.https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/263091/?mode=locationThe Wyoming Coop Unit is seeking an Associate Research Scientist to conduct research on ungulate migratio…",
@@ -4656,25 +4595,6 @@
         "Graduate Opportunities"
       ],
       "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120180",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "tamu-120086",
-      "title": "Invasive Species Strike Team - Desert Research Learning Center",
-      "description": "Invasive Species Strike Team - Desert Research Learning Center SummaryAmerican Conservation Experience, a nonprofit Conservation Corps, in partnership with USFWS, is seeking 2 Members to contribute to regional invasive species removal projects under the mentorship of USFWS Sta…",
-      "url": "https://usaconservation.applicantpool.com/jobs/1340498",
-      "employer": "American Conservation Experience",
-      "employer_type": "Private",
-      "location": "Tucson, Arizona",
-      "salary": "$600 per week",
-      "deadline": "2026-12-21",
-      "deadline_raw": "12/21/2026",
-      "published": "2026-11-10",
-      "tags": [
-        "Undergraduate Opportunities"
-      ],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120086",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
     },
@@ -5136,7 +5056,7 @@
       "id": "tamu-120504",
       "title": "Community Volunteer Ambassador, Alaska Public Lands Information Center - AmeriCorps",
       "description": "PLEASE NOTE: All applications must be submitted through this link - https://form.jotform.com/StewardsIPP/cva-member-application-2027 Position Title: Community Volunteer Ambassador – AmeriCorps Conservation Legacy Program: Stewards Individual Placements Site Location: Alaska Pu…",
-      "url": "https://secure.entertimeonline.com/ta/conservationlegacy.careers?ShowJob=705205763",
+      "url": "https://form.jotform.com/StewardsIPP/cva-member-application-2027",
       "employer": "Stewards Individual Placements",
       "employer_type": "Private",
       "location": "605 W. 4th Ave, Suite 105, Anchorage, AK 99501 (Alaska)",
@@ -5144,7 +5064,10 @@
       "deadline": "2026-12-30",
       "deadline_raw": "12/30/2026",
       "published": "2026-11-30",
-      "tags": [],
+      "tags": [
+        "Undergraduate Opportunities",
+        "Graduate Opportunities"
+      ],
       "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120504",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
@@ -5237,6 +5160,26 @@
         "Undergraduate Opportunities"
       ],
       "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=116741",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
+      "id": "tamu-120555",
+      "title": "Water Quality & Watershed Project Manager - Indianapolis, IN",
+      "description": "Role Overview:The Total Maximum Daily Load (TMDL) Project Manager is part of the Watershed Planning and Restoration Section within IDEM's Office of Water Quality. This position helps improve Indiana's rivers, streams, and lakes by evaluating water quality conditions, identifyi…",
+      "url": "https://workforindiana.in.gov/job/Indianapolis-Water-Quality-&-Watershed-Project-Manager-IN-46219/1454889200/",
+      "employer": "IN Department of Environmental Management",
+      "employer_type": "State",
+      "location": "2525 N Shadeland Ave (Indianapolis, Indiana)",
+      "salary": "starting at $53,222 per year",
+      "deadline": "2026-12-31",
+      "deadline_raw": "12/31/2026",
+      "published": "2026-12-02",
+      "tags": [
+        "Undergraduate Opportunities",
+        "Graduate Opportunities"
+      ],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120555",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
     },
@@ -5586,7 +5529,7 @@
     {
       "id": "tamu-118365",
       "title": "Natural Resource Monitors",
-      "description": "General DescriptionThe Natural Resource Monitor will be a full-time, hourly employee providing construction monitoring and natural resource survey support for projects in Texas near the US/Mexico border, proximate to Presidio, Texas. The Natural Resource Monitor must be knowle…",
+      "description": "General DescriptionThe Natural Resource Monitor will be a full-time, hourly employee providing construction monitoring and natural resource survey support for projects in Texas near the US/Mexico border, proximate to Sierra Blanca , Texas. The Natural Resource Monitor must be…",
       "url": "https://jobs.rwfm.tamu.edu/view-job/?id=118365",
       "employer": "Vernadero Group Incorporated",
       "employer_type": "Private",
@@ -7289,6 +7232,44 @@
       "source_key": "tamu"
     },
     {
+      "id": "tamu-114976",
+      "title": "Lead Environmental Specialist/Planner (QSD/QSP)",
+      "description": "Position DetailsInsignia is seeking a Lead Environmental Specialist/Planner with Qualified SWPPP Developer and Qualified SWPPP Practitioner (QSD/QSP) certifications to support projects across Northern and Southern California. This is a full-time, hybrid role that includes regu…",
+      "url": "https://insigniaenvironmental.com/job-opportunities/",
+      "employer": "Insignia Environmental",
+      "employer_type": "Private",
+      "location": "multiple | remote work allowed",
+      "salary": "$70,000 to $95,000 per year",
+      "deadline": "2027-01-01",
+      "deadline_raw": "01/01/2027",
+      "published": "2026-10-07",
+      "tags": [
+        "Graduate Opportunities"
+      ],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=114976",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
+      "id": "tamu-113281",
+      "title": "Senior Environmental Planner/Project Manager",
+      "description": "Insignia is seeking a highly experienced Senior Environmental Planner/Project Manager to lead the development and delivery of complex environmental planning and permitting for energy projects. This senior-level position involves managing multidisciplinary teams, directing the…",
+      "url": "https://careers.insigniaenvironmental.com/jobs/senior-environmental-planner-project-manager?src=tamu",
+      "employer": "Insignia Environmental",
+      "employer_type": "Private",
+      "location": "Menlo Park, California",
+      "salary": "$100,000 to $170,000 per year",
+      "deadline": "2027-01-01",
+      "deadline_raw": "01/01/2027",
+      "published": "2026-10-07",
+      "tags": [
+        "Graduate Opportunities"
+      ],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=113281",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
       "id": "tamu-119297",
       "title": "Lance-tailed Manakin behavior: short-term field volunteer/intern in the Republic of Panama",
       "description": "Two volunteer/intern field assistant positions are available 20 Feb to 15 Jun 2027, to take part in an ongoing behavioral study of female mate choice and male display behavior in Lance- tailed Manakins (Chiroxiphia lanceolata) in Panama. These positions are designed to maximiz…",
@@ -7551,6 +7532,23 @@
       "detail_url": null,
       "source": "PARC (herpetology)",
       "source_key": "parc"
+    },
+    {
+      "id": "tamu-120563",
+      "title": "Fish and Wildlife Technician I (Interim)",
+      "description": "How to apply To be considered, interested candidates must apply at the following web link (https://kypersonnelcabinet.csod.com/ats/careersite/JobDetails.aspx?id=65718&site=2) and click Apply Now. In addition, please email nick.simpson@ky.gov to verify your application was rece…",
+      "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/home/requisition/80124?c=kypersonnelcabinet&sq=fish%20and%20wildlife%20technician%20i%20(interim)",
+      "employer": "Kentucky Department of Fish and Wildlife Resources",
+      "employer_type": "State",
+      "location": "Murray, Kentucky",
+      "salary": "$13.76 per hour",
+      "deadline": "2027-01-03",
+      "deadline_raw": "01/03/2027",
+      "published": "2026-12-02",
+      "tags": [],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120563",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
     },
     {
       "id": "tamu-120505",
@@ -7888,26 +7886,6 @@
         "Undergraduate Opportunities"
       ],
       "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120136",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "tamu-120356",
-      "title": "Community Volunteer Ambassador - Joshua Tree National Park",
-      "description": "PLEASE NOTE: All applications must be submitted through this link - https://form.jotform.com/StewardsIPP/cva-member-application-2027 Position Title: Community Volunteer Ambassador – AmeriCorps Conservation Legacy Program: Stewards Individual Placements Site Location: Joshua Tr…",
-      "url": "https://form.jotform.com/StewardsIPP/cva-member-application-2027",
-      "employer": "Stewards Individual Placements",
-      "employer_type": "Private",
-      "location": "74485 National Park Drive, Twentynine Palms, CA 92277 (California)",
-      "salary": "starting at $700 per week",
-      "deadline": "2027-01-07",
-      "deadline_raw": "01/07/2027",
-      "published": "2026-11-20",
-      "tags": [
-        "Undergraduate Opportunities",
-        "Graduate Opportunities"
-      ],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120356",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
     },
@@ -8303,23 +8281,6 @@
       "source_key": "tamu"
     },
     {
-      "id": "tamu-120109",
-      "title": "Cabin Leader",
-      "description": "Dunes Learning Center is the nonprofit Official Outdoor School of Indiana Dunes National Park and the leader of environmental education in the area. We serve a diverse community and seek a diverse workforce. Dunes Learning Center is an equal opportunity provider and does not d…",
-      "url": "https://duneslearningcenter.org/employment",
-      "employer": "Dunes Learning Center",
-      "employer_type": "Private",
-      "location": "700 Howe Road (Chesterton, Indiana)",
-      "salary": "starting at $13.50 per hour",
-      "deadline": "2027-01-08",
-      "deadline_raw": "01/08/2027",
-      "published": "2026-11-13",
-      "tags": [],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120109",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
       "id": "tamu-119919",
       "title": "Spring Conservation Crew Member",
       "description": "Position Title: Spring Conservation Crew MemberLocation: Based out of Swoope, VACompensation: $600 per week ($500 living stipend + $100 additional benefit)Terms of ServiceStart Date: February 22nd, 2027End Date: May 11th, 2027AmeriCorps Education Award: $1,956.35 upon successf…",
@@ -8394,6 +8355,26 @@
       "published": "2026-09-29",
       "tags": [],
       "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=119093",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
+      "id": "tamu-98546",
+      "title": "Bird Diversity Project — Internship in South Africa",
+      "description": "With more than 200 bird species recorded on the reserve, this project examines bird diversity and habitat use across a 27,000-hectare (66,700-acre) nature reserve in Limpopo, South Africa. The reserve includes bushveld, savanna, and woodland habitats, as well as natural pans a…",
+      "url": "https://bushveldbiodiversity.org/",
+      "employer": "Bushveld Biodiversity Research Centre",
+      "employer_type": "Private",
+      "location": "5GG9+W3 Maasstroom, South Africa (Maasstroom, South Africa)",
+      "salary": "none",
+      "deadline": "2027-01-08",
+      "deadline_raw": "01/08/2027",
+      "published": "2026-09-21",
+      "tags": [
+        "Undergraduate Opportunities",
+        "Graduate Opportunities"
+      ],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=98546",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
     },
@@ -8594,6 +8575,46 @@
         "Faculty / Post-Doc Appointments"
       ],
       "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120412",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
+      "id": "tamu-120562",
+      "title": "Natural Areas Management Intern",
+      "description": "The Natural Areas Management Intern positions run from ~ mid-May to mid-August. These positions are great for college students or others looking to gain experience in natural areas management field work including native seed harvest, invasive species management, and ecosystem…",
+      "url": "https://www.governmentjobs.com/careers/pottcounty/jobs/5564766-0/natural-areas-management-intern",
+      "employer": "Pottawattamie Conservation",
+      "employer_type": "County",
+      "location": "C46Q+6H Honey Creek, IA, USA (Honey Creek, Iowa)",
+      "salary": "$14 to $15 per hour",
+      "deadline": "2027-01-15",
+      "deadline_raw": "01/15/2027",
+      "published": "2026-12-02",
+      "tags": [
+        "Undergraduate Opportunities",
+        "Graduate Opportunities"
+      ],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120562",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
+      "id": "tamu-120564",
+      "title": "John W. Webster - Hitchcock Conservation Fellowship",
+      "description": "The John W. Webster - Conservation Fellowship is a 36-week program (mid-March to late November) intended to provide a broad range of land stewardship and leadership experiences for those seeking a career in the natural areas management field. The fellow will have the opportuni…",
+      "url": "https://www.governmentjobs.com/careers/pottcounty/jobs/5564806-0/john-w-webster-hitchcock-conservation-fellowship",
+      "employer": "Pottawattamie Conservation",
+      "employer_type": "County",
+      "location": "C45Q+44 Honey Creek, IA, USA (Honey Creek, Iowa)",
+      "salary": "$16 to $18 per hour",
+      "deadline": "2027-01-15",
+      "deadline_raw": "01/15/2027",
+      "published": "2026-12-02",
+      "tags": [
+        "Undergraduate Opportunities",
+        "Graduate Opportunities"
+      ],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120564",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
     },
@@ -9562,6 +9583,26 @@
       "source_key": "tamu"
     },
     {
+      "id": "tamu-97809",
+      "title": "Predator Ecology & Monitoring Project – South Africa",
+      "description": "This project focuses on the ecology, distribution, and population dynamics of large carnivores and mesocarnivores within a bushveld ecosystem in Limpopo Province, South Africa.The reserve supports a regionally important population of leopards, as well as a healthy population o…",
+      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=97809",
+      "employer": "Bushveld Biodiversity Research Centre",
+      "employer_type": "Private",
+      "location": "5GG9+W3 Maasstroom, South Africa (South Africa)",
+      "salary": "none",
+      "deadline": "2027-01-29",
+      "deadline_raw": "01/29/2027",
+      "published": "2026-04-09",
+      "tags": [
+        "Undergraduate Opportunities",
+        "Graduate Opportunities"
+      ],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=97809",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
       "id": "tamu-120315",
       "title": "Palos Conservation Corps Assistant Crew Manager",
       "description": "Palos Conservation Corps Assistant Crew ManagerReports to: Palos Conservation Corps Crew ManagerStart date: ASAPPay rate: $23.00/hourLocation: Ability to meet at designated meetup location at 9901 Willow Springs Road, Willow Springs ILSchedule: Full Time Position (36 hours per…",
@@ -9721,6 +9762,23 @@
         "Graduate Opportunities"
       ],
       "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=119635",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
+      "id": "tamu-120556",
+      "title": "Fisheries Project Coordinator or Technician",
+      "description": "Job Title: Fisheries Project Technician or CoordinatorJob Type: Full-TimeLocation: College Station Office, Or Remote, based in coastal Texas, Louisiana, or Mississippi Salary: Commensurate with experience Closing Date: Open until filled with rolling interviews Background: LGL…",
+      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120556",
+      "employer": "LGL Ecological Research Associates",
+      "employer_type": "Private",
+      "location": "College Station, Texas | remote work allowed",
+      "salary": "Commensurate / Negotiable",
+      "deadline": "2027-01-31",
+      "deadline_raw": "01/31/2027",
+      "published": "2026-12-02",
+      "tags": [],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120556",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
     },
@@ -10610,6 +10668,25 @@
       "source_key": "tamu"
     },
     {
+      "id": "tamu-120560",
+      "title": "2027 Aquatic Biology Undergraduate Research Internships",
+      "description": "The Thomas More University Biology Field Station, home of the Center for Ohio River Research & Education (CORRE), is offering eight paid research internships for undergraduate students. These internships are in the fields of aquatic biology, conservation, ecology, and environm…",
+      "url": "https://www.thomasmore.edu/academics/explore-campus/biology-field-station/undergraduate-summer-research-internships/",
+      "employer": "Thomas More University Biology Field Station",
+      "employer_type": "Private",
+      "location": "8309 Mary Ingles Hwy (California, Kentucky)",
+      "salary": "starting at $5,000 per year",
+      "deadline": "2027-02-05",
+      "deadline_raw": "02/05/2027",
+      "published": "2026-12-02",
+      "tags": [
+        "Undergraduate Opportunities"
+      ],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120560",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
       "id": "tamu-120278",
       "title": "Biologist Technician Fisheries",
       "description": "The Wyoming Game and Fish Department is seeking to hire twenty-four (24) Biologist Technicians - Fisheries. These seasonal positions will assist fisheries management crews with all aspects of aquatic resource management activities. Positions will be based out of Casper, Cody,…",
@@ -10712,6 +10789,23 @@
         "Undergraduate Opportunities"
       ],
       "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=119610",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
+      "id": "tamu-120551",
+      "title": "Hawai'i Forest Bird Survey Technicians",
+      "description": "The National Park Service Pacific Island Inventory and Monitoring Network is seeking two Landbird Survey Technicians to assist with forest bird monitoring in Haleakalā National Park (HALE) on Maui. The positions are based at Hawaiʻi Volcanoes National Park (HAVO) on Hawaiʻi Is…",
+      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120551",
+      "employer": "National Park Service",
+      "employer_type": "Federal",
+      "location": "Hawaii Volcanoes National Park, Hawaii",
+      "salary": "starting at $26 per hour",
+      "deadline": "2027-02-12",
+      "deadline_raw": "02/12/2027",
+      "published": "2026-12-02",
+      "tags": [],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120551",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
     },
@@ -10880,6 +10974,23 @@
         "Graduate Opportunities"
       ],
       "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=113921",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
+      "id": "tamu-120553",
+      "title": "Nest Search Technicians",
+      "description": "Job Title: Field Technician - Nest SearchingBase Salary/Hourly Range: $20.89 per hourLocation: Whiskeytown National Recreation Area, CaliforniaApplication: Send a cover letter, resume, and 3 professional references to Tom McLaren and Elijah Hayes; pointcrew@klamathbird.org. Pl…",
+      "url": "https://klamathbird.org/about-kbo/careers-and-opportunities/2027-nest-searching-field-technicians/",
+      "employer": "Klamath Bird Observatory",
+      "employer_type": "Private",
+      "location": "Whiskeytown National Recreation Area (California)",
+      "salary": "starting at $20.89 per hour",
+      "deadline": "2027-02-26",
+      "deadline_raw": "02/26/2027",
+      "published": "2026-12-02",
+      "tags": [],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120553",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
     },
@@ -11439,19 +11550,19 @@
       "source_key": "tamu"
     },
     {
-      "id": "tamu-120454",
-      "title": "Wildlife Technician",
-      "description": "JOB TITLE: Wildlife Technician CLASSIFICATION: Crew Trainee or Crew Member (depending on experience)STARTING WAGE RANGE: $18.75 - $20.75/hour (crew trainee / no prior experience) or $21.75 - $23.75/hour (crew member / with prior experience)EMPLOYMENT TYPE: Full time, seasonal,…",
+      "id": "tamu-120550",
+      "title": "Wildlife Specialist",
+      "description": "JOB TITLE: Wildlife SpecialistCLASSIFICATION: Division SpecialistSTARTING WAGE RANGE: $28.75 - $35.75/hourEMPLOYMENT TYPE: Full time, seasonal, hourlyLOCATION: Trinity County, CA, with field assignments in adjacent counties About the Watershed CenterThe Watershed Research and…",
       "url": "https://www.thewatershedcenter.com/careers",
       "employer": "The Watershed Research and Training Center",
       "employer_type": "Private",
-      "location": "multiple",
-      "salary": "$18.75 to $23.75 per hour",
+      "location": "Hayfork, California",
+      "salary": "$28.75 to $35.75 per hour",
       "deadline": "2027-03-15",
       "deadline_raw": "03/15/2027",
-      "published": "2026-11-30",
+      "published": "2026-12-02",
       "tags": [],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120454",
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120550",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
     },
@@ -11615,6 +11726,25 @@
         "Graduate Opportunities"
       ],
       "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=119584",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
+      "id": "tamu-112680",
+      "title": "Environmental Education Internship",
+      "description": "Apply now for a paid, career-enhancing internship:● Become an Everglades Educator & Mentor● Learn Teaching Techniques & Everglades Ecology through Hands-on Field Experiences● Design Environmental Education Resources● Connect Campers to their Watershed through Live Virtual & In…",
+      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=112680",
+      "employer": "Grassy Waters Preserve",
+      "employer_type": "City",
+      "location": "8264 northlake blvd (west palm beach, Florida)",
+      "salary": "$15 per hour",
+      "deadline": "2027-03-29",
+      "deadline_raw": "03/29/2027",
+      "published": "2026-01-27",
+      "tags": [
+        "Undergraduate Opportunities"
+      ],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=112680",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
     },
@@ -12074,6 +12204,23 @@
       "source_key": "tamu"
     },
     {
+      "id": "tamu-120552",
+      "title": "Point Count Technicians",
+      "description": "Job Title: Point Count Technician – Point Count ProgramBase Salary/Hourly Range: $20.89 per hourLocation: based in Ashland, Oregon; field work throughout Oregon and northern CaliforniaApplication: Send a PDF document including a cover letter, resume, and 3 professional referen…",
+      "url": "https://klamathbird.org/about-kbo/careers-and-opportunities/2027-point-count-technicians/",
+      "employer": "Klamath Bird Observatory",
+      "employer_type": "Private",
+      "location": "Ashland, Oregon",
+      "salary": "starting at $20.89 per hour",
+      "deadline": "2027-04-23",
+      "deadline_raw": "04/23/2027",
+      "published": "2026-12-02",
+      "tags": [],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120552",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
       "id": "tamu-114419",
       "title": "Experiential Education Course: Cycle the Rockies - Energy & Climate Change in Montana",
       "description": "In this month-long field course, students embark on a 700-mile bicycle journey across Montana, starting in the ranchlands and coalfields near Billings, passing through various energy production facilities on the central plains, visiting the state capitol in Helena, and conclud…",
@@ -12093,10 +12240,27 @@
       "source_key": "tamu"
     },
     {
+      "id": "tamu-120566",
+      "title": "Human Dimensions Field Technician - Coastal Recreation Observations",
+      "description": "Position Summary:Compensation: $16.00/hour Type: Full-timeHousing: Provided, may include shared roomsStart Date: Mid May 2027End Date: End of July 2027Location: United States Gulf Coast (with sites in coastal Louisiana, Mississippi, and Alabama)Additional Details: This positio…",
+      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120566",
+      "employer": "Dayer Human Dimensions Lab, Virginia Tech Department of Fish and Wildlife Conservation",
+      "employer_type": "State",
+      "location": "United States Gulf Coast (Louisiana, Mississippi, and Alabama) (United States)",
+      "salary": "up to $16 per hour",
+      "deadline": "2027-04-30",
+      "deadline_raw": "04/30/2027",
+      "published": "2026-12-02",
+      "tags": [],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120566",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
       "id": "tamu-120056",
       "title": "Environmental Education Fellowship",
-      "description": "Osprey Wilds Environmental Learning Center is a public, 501(c)(3) non-profit residential learning center near Sandstone, MN that provides outdoor educational opportunities to diverse audiences in an intimate setting. Gain experience in current environmental education methods,…",
-      "url": "https://ospreywilds.org/aboutus/work/fellowship/",
+      "description": "Dunes Learning Center is the nonprofit education partner of Indiana Dunes National Park and the leader of environmental education in the area. We serve a diverse community and seek a diverse workforce. Dunes Learning Center is an equal opportunity provider and does not discrim…",
+      "url": "https://duneslearningcenter.org/employment",
       "employer": "Dunes Learning Center",
       "employer_type": "Private",
       "location": "700 Howe Road (Chesterton, Indiana)",
@@ -12513,6 +12677,25 @@
         "Graduate Opportunities"
       ],
       "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=108543",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
+      "id": "tamu-120536",
+      "title": "Environmental Education Fellowship",
+      "description": "Osprey Wilds Environmental Learning Center is a public, 501(c)(3) non-profit residential learning center near Sandstone, MN that provides outdoor educational opportunities to diverse audiences in an intimate setting. Gain experience in current environmental education methods,…",
+      "url": "https://ospreywilds.org/aboutus/work/fellowship/",
+      "employer": "Osprey Wilds Environmental Learning Center",
+      "employer_type": "Private",
+      "location": "54165 AUDUBON DR (Sandstone, Minnesota)",
+      "salary": "$225 to $275 per week",
+      "deadline": "2027-06-01",
+      "deadline_raw": "06/01/2027",
+      "published": "2026-12-01",
+      "tags": [
+        "Graduate Opportunities"
+      ],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120536",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
     },
@@ -12985,6 +13168,23 @@
       "detail_url": null,
       "source": "PARC (herpetology)",
       "source_key": "parc"
+    },
+    {
+      "id": "afwa-18a18b0cde",
+      "title": "Herpetofauna Species Lead",
+      "description": null,
+      "url": "https://www.governmentjobs.com/careers/washington/jobs/5562386/herpetofauna-species-lead-fish-wildlife-biologist-4-permanent-2026-09904",
+      "employer": "Washington Department of Fish & Wildlife",
+      "employer_type": null,
+      "location": null,
+      "salary": null,
+      "deadline": null,
+      "deadline_raw": null,
+      "published": null,
+      "tags": [],
+      "detail_url": null,
+      "source": "AFWA member agencies",
+      "source_key": "afwa"
     },
     {
       "id": "afwa-17f29c59b7",
