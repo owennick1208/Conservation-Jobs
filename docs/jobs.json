@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T19:23:09+00:00",
-  "count": 1034,
+  "generated_at": "2026-12-25T19:11:05+00:00",
+  "count": 1028,
   "sources": {
     "parc": {
       "name": "PARC (herpetology)",
@@ -9,7 +9,7 @@
     },
     "tamu": {
       "name": "TAMU Natural Resources Board",
-      "count": 1128,
+      "count": 1119,
       "ok": true
     },
     "fws": {
@@ -46,108 +46,6 @@
       "detail_url": null,
       "source": "PARC (herpetology)",
       "source_key": "parc"
-    },
-    {
-      "id": "tamu-120979",
-      "title": "Wildlife Biologist 2 – Private Lands Program",
-      "description": "JOB DESCRIPTIONThis position is part of the Private Lands Program and will work in several counties in Southwest Georgia. Under general supervision, duties include but are not limited to working intensively with landowners, farmers, natural resource agency personnel, and other…",
-      "url": "https://gadnr.org/careers",
-      "employer": "Georgia Department of Natural Resources",
-      "employer_type": "State",
-      "location": "Bainbridge, Georgia",
-      "salary": "$54,966.16 per year",
-      "deadline": "2026-12-24",
-      "deadline_raw": "12/24/2026",
-      "published": "2026-12-17",
-      "tags": [],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120979",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "tamu-120533",
-      "title": "Fisheries Technician",
-      "description": "Please find position number 708401 on the CTWS Job Portal website.Duty Station: The Dalles, Oregon Field Office. This position will assist the project biologist with research on Pacific lamprey (eels). Duties include: tagging, creeling and data collection/recording of adult la…",
-      "url": "https://warmsprings-nsn.gov/job-opportunities/",
-      "employer": "Confederated Tribes of Warm Springs",
-      "employer_type": "Tribal Government",
-      "location": "The Dalles, Oregon",
-      "salary": "$17 to $24 per hour",
-      "deadline": "2026-12-24",
-      "deadline_raw": "12/24/2026",
-      "published": "2026-12-17",
-      "tags": [],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120533",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "tamu-120829",
-      "title": "Energy Projects Manager",
-      "description": "ResponsibilitiesEvaluate energy-related projects or programs to reduce energy costs and improve energy efficiency prior to and during the designing, building, or remodeling stages of construction.Develop and conduct energy programing on the reservation, including grant managem…",
-      "url": "https://fa-ewrl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2062/?location=Cloquet%252C+MN%252C+United+States&locationId=100000008226212&locationLevel=city&mode=location&radius=25&radiusUnit=MI",
-      "employer": "Fond du Lac Band of Lake Superior Chippewa",
-      "employer_type": "Tribal Government",
-      "location": "1720 Big Lake Road (Cloquet, Minnesota)",
-      "salary": "Commensurate / Negotiable",
-      "deadline": "2026-12-24",
-      "deadline_raw": "12/24/2026",
-      "published": "2026-12-11",
-      "tags": [],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120829",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "tamu-120622",
-      "title": "Full and Part Time Spring Animal Care Internship (February-May)",
-      "description": "Lubee Bat ConservancyLubee Bat Conservancy is a non-profit organization dedicated to saving bats and their habitats through conservation, education, and awareness with a focus on children and community engagement.Full and Part Time Spring Animal Care Internship (February-May)L…",
-      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120622",
-      "employer": "Lubee Bat Conservancy",
-      "employer_type": "Private",
-      "location": "1309 NW 192nd Ave (Gainesville, Florida)",
-      "salary": "none",
-      "deadline": "2026-12-24",
-      "deadline_raw": "12/24/2026",
-      "published": "2026-12-04",
-      "tags": [],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120622",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "tamu-120636",
-      "title": "Natural Resource Coordinator",
-      "description": "Under the direction of the Deputy Commissioner of Urban Forestry, the Natural Resource Specialist plans, implements, and monitors ecological restoration and vegetation management on City parks, natural areas. and open space. The position assesses site conditions, controls inva…",
-      "url": "https://www.governmentjobs.com/careers/cleveland/jobs/5566953/natural-resource-coordinator?keywords=natural%20resource&pagetype=jobOpportunitiesJobs",
-      "employer": "City of Cleveland",
-      "employer_type": "City",
-      "location": "601 Lakeside Ave E (Cleveland, Ohio)",
-      "salary": "$74,000 per year",
-      "deadline": "2026-12-24",
-      "deadline_raw": "12/24/2026",
-      "published": "2026-12-03",
-      "tags": [],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120636",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "tamu-120434",
-      "title": "Inland/Great Lakes Fisheries Biologist",
-      "description": "GLIFWC is seeking an Inland/Great Lakes Fisheries Biologist to join a team of interdisciplinary scientists in GLIFWC’s Biological Services Division (BSD). Fisheries staff work with 11 Ojibwe member tribes who retained treaty rights in the Ceded Territories of Wisconsin, Michig…",
-      "url": "https://glifwc.org",
-      "employer": "Great Lakes Indian Fish & Wildlife Commission",
-      "employer_type": "Tribal Government",
-      "location": "Odanah, Wisconsin",
-      "salary": "$50,309 to $54,749 per year",
-      "deadline": "2026-12-24",
-      "deadline_raw": "12/24/2026",
-      "published": "2026-11-30",
-      "tags": [],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120434",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
     },
     {
       "id": "tamu-120869",
@@ -1467,6 +1365,26 @@
       "published": "2026-12-17",
       "tags": [],
       "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120934",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
+      "id": "tamu-120976",
+      "title": "Seasonal Naturalist",
+      "description": "The Georgia Department of Natural Resources, Wildlife Resources Division is seeking college students, recent graduates, and others interested in environmental education to fill seasonal naturalist positions at the Charlie Elliott Wildlife Center. Location: Mansfield, GeorgiaDa…",
+      "url": "https://gadnr.org/careers",
+      "employer": "Georgia Department of Natural Resources",
+      "employer_type": "State",
+      "location": "543 Elliott Trail (Mansfield, Georgia)",
+      "salary": "$12 per hour",
+      "deadline": "2026-12-31",
+      "deadline_raw": "12/31/2026",
+      "published": "2026-12-17",
+      "tags": [
+        "Undergraduate Opportunities",
+        "Graduate Opportunities"
+      ],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120976",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
     },
@@ -12606,6 +12524,25 @@
       "source_key": "tamu"
     },
     {
+      "id": "tamu-121265",
+      "title": "PhD Position in Avian Disease Ecology at the University of New Hampshire",
+      "description": "Description: A PhD assistantship is available in the University of New Hampshire’s Department of Natural Resources and the Environment, advised by Dr. Andrea Ayala of the Avian Disease Ecology Laboratory. The PhD student will be enrolled in the Natural Resources and Earth Syst…",
+      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=121265",
+      "employer": "University of New Hampshire",
+      "employer_type": "State",
+      "location": "56 College Road (Durham, New Hampshire)",
+      "salary": "starting at $43,225 per year",
+      "deadline": "2027-02-01",
+      "deadline_raw": "02/01/2027",
+      "published": "2026-12-22",
+      "tags": [
+        "Graduate Opportunities"
+      ],
+      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=121265",
+      "source": "TAMU Natural Resources Board",
+      "source_key": "tamu"
+    },
+    {
       "id": "tamu-120930",
       "title": "Project Coordinator Member - Everglades National Park",
       "description": "SummaryAmerican Conservation Experience, a nonprofit Conservation Corps, in partnership with Everglades National Park, is seeking ONE Project Coordinator Member to contribute to the overall management and administration of the South Florida Natural Resources Center alongside N…",
@@ -15061,25 +14998,6 @@
       "source_key": "tamu"
     },
     {
-      "id": "tamu-121265",
-      "title": "PhD Position in Avian Disease Ecology at the University of New Hampshire",
-      "description": "Description: A PhD assistantship is available in the University of New Hampshire’s Department of Natural Resources and the Environment, advised by Dr. Andrea Ayala of the Avian Disease Ecology Laboratory. The PhD student will be enrolled in the Natural Resources and Earth Syst…",
-      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=121265",
-      "employer": "University of New Hampshire",
-      "employer_type": "State",
-      "location": "56 College Road (Durham, New Hampshire)",
-      "salary": "starting at $43,225 per year",
-      "deadline": "2027-03-01",
-      "deadline_raw": "03/01/2027",
-      "published": "2026-12-22",
-      "tags": [
-        "Graduate Opportunities"
-      ],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=121265",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
       "id": "tamu-121278",
       "title": "Fully Funded M.S. Graduate Research Assistantship",
       "description": "DescriptionThe Department of Wildlife, Fisheries and Aquaculture at Mississippi State University is recruiting an M.S. student for a U.S. Environmental Protection Agency Farmer-to-Farmer project. The project investigates slag bioreactors as an edge-of-field conservation practi…",
@@ -15773,26 +15691,6 @@
       "published": "2026-11-11",
       "tags": [],
       "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120082",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "tamu-120093",
-      "title": "Elk Research Technician",
-      "description": "Description: Oklahoma State University is hiring full-time, temporary field technicians to assist with field research on elk population demography and ecology in southeastern Oklahoma. Preferred start (5/3/2027) and end (8/15/2027) may be flexible and applicants with conflicts…",
-      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120093",
-      "employer": "Oklahoma State University",
-      "employer_type": "State",
-      "location": "Clayton, Oklahoma",
-      "salary": "starting at $15 per hour",
-      "deadline": "2027-03-01",
-      "deadline_raw": "03/01/2027",
-      "published": "2026-11-11",
-      "tags": [
-        "Undergraduate Opportunities",
-        "Graduate Opportunities"
-      ],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120093",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
     },
