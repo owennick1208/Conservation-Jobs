@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T17:55:21+00:00",
-  "count": 1020,
+  "generated_at": "2026-12-27T18:20:36+00:00",
+  "count": 1016,
   "sources": {
     "parc": {
       "name": "PARC (herpetology)",
@@ -9,12 +9,12 @@
     },
     "tamu": {
       "name": "TAMU Natural Resources Board",
-      "count": 1111,
+      "count": 1107,
       "ok": true
     },
     "fws": {
       "name": "USAJobs · Fish & Wildlife Service",
-      "count": 33,
+      "count": 32,
       "ok": true
     },
     "afwa": {
@@ -46,40 +46,6 @@
       "detail_url": null,
       "source": "PARC (herpetology)",
       "source_key": "parc"
-    },
-    {
-      "id": "tamu-120064",
-      "title": "Environmental Restoration Team Lead Member",
-      "description": "This opportunity will be focused on improving rangeland and restoration of Sage-steppe ecosystems. The member will assist the Eagle Lake and Applegate field offices with various fieldwork throughout the field offices. This position is intensely physically demanding and require…",
-      "url": "https://usaconservation.applicantpool.com/jobs/1340392",
-      "employer": "American Conservation Experience",
-      "employer_type": "Private",
-      "location": "Cedarville, California",
-      "salary": "up to $875 per week",
-      "deadline": "2026-12-26",
-      "deadline_raw": "12/26/2026",
-      "published": "2026-11-11",
-      "tags": [],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120064",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "tamu-120065",
-      "title": "Environmental Restoration Team Member",
-      "description": "This opportunity will be focused on improving rangeland and restoration of Sage-steppe ecosystems. The member will assist the Eagle Lake and Applegate field offices with various fieldwork throughout the field offices. This position is intensely physically demanding and require…",
-      "url": "https://usaconservation.applicantpool.com/jobs/1340393",
-      "employer": "American Conservation Experience",
-      "employer_type": "Private",
-      "location": "Cedarville, California",
-      "salary": "up to $775 per week",
-      "deadline": "2026-12-26",
-      "deadline_raw": "12/26/2026",
-      "published": "2026-11-11",
-      "tags": [],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=120065",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
     },
     {
       "id": "tamu-120946",
@@ -569,23 +535,6 @@
       "published": "2026-12-14",
       "tags": [],
       "detail_url": "https://www.usajobs.gov:443/job/896046700",
-      "source": "USAJobs · Fish & Wildlife Service",
-      "source_key": "fws"
-    },
-    {
-      "id": "fws-CBYP-27-13135184-DE-BBC",
-      "title": "Laborer (Trails) (Seasonals)",
-      "description": "The primary purpose of the Laborer (Trails) is to support conservation and public access by completing general laboring work on trails, grounds, and related outdoor facilities. They use hand and powered tools, handle materials, and follow established procedures to help maintai…",
-      "url": "https://www.usajobs.gov:443/job/896046800",
-      "employer": "U.S. Fish and Wildlife Service",
-      "employer_type": "Federal",
-      "location": "Soldotna, Alaska",
-      "salary": "$24.16 – $30.49 PH",
-      "deadline": "2026-12-28",
-      "deadline_raw": "2026-12-28T23:59:59.9970",
-      "published": "2026-12-14",
-      "tags": [],
-      "detail_url": "https://www.usajobs.gov:443/job/896046800",
       "source": "USAJobs · Fish & Wildlife Service",
       "source_key": "fws"
     },
@@ -5452,23 +5401,6 @@
         "Graduate Opportunities"
       ],
       "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=121164",
-      "source": "TAMU Natural Resources Board",
-      "source_key": "tamu"
-    },
-    {
-      "id": "tamu-121160",
-      "title": "Post-baccalaureate Research Fellow (Herpetology)",
-      "description": "The Herpetology Program at Archbold Biological Station (www.archbold-station.org) is seeking a post-baccalaureate research fellow to join our team and support our ongoing 59-year study of the demography, ecology, and behavior of threatened Gopher Tortoises. Fellows will partic…",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743883",
-      "employer": "Archbold Biological Station",
-      "employer_type": "Private",
-      "location": "123 Main Dr (Venus, Florida)",
-      "salary": "$15 per hour",
-      "deadline": "2027-01-08",
-      "deadline_raw": "01/08/2027",
-      "published": "2026-12-21",
-      "tags": [],
-      "detail_url": "https://jobs.rwfm.tamu.edu/view-job/?id=121160",
       "source": "TAMU Natural Resources Board",
       "source_key": "tamu"
     },
